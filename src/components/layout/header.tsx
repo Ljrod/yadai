@@ -30,8 +30,8 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-2 ml-auto">
-          <Button variant="default" className="hidden sm:flex bg-accent hover:bg-accent/80 text-accent-foreground">
-            Agendar Ahora
+          <Button asChild variant="default" className="hidden sm:flex">
+            <Link href="#contact">Agendar Ahora</Link>
           </Button>
           <Sheet>
             <SheetTrigger asChild>
@@ -56,7 +56,9 @@ export function Header() {
                     {link.label}
                   </Link>
                 ))}
-                <Button className="mt-4 bg-accent hover:bg-accent/80 text-accent-foreground">Agendar Ahora</Button>
+                <Button asChild className="mt-4">
+                  <Link href="#contact">Agendar Ahora</Link>
+                </Button>
               </div>
             </SheetContent>
           </Sheet>
