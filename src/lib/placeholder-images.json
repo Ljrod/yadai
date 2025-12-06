@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "showcase-1",
+      "description": "Elegant pink manicure with floral design.",
+      "imageUrl": "https://images.unsplash.com/photo-1651609049058-7c17fea62283?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW5pY3VyZSUyMGZsb3JhbHxlbnwwfHx8fDE3NjUwMzcwOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "manicure floral"
+    },
+    {
+      "id": "showcase-2",
+      "description": "Vibrant red pedicure.",
+      "imageUrl": "https://images.unsplash.com/photo-1762114468792-ced36e281323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVkaWN1cmUlMjByZWR8ZW58MHx8fHwxNzY1MDM3MDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pedicure red"
+    },
+    {
+      "id": "showcase-3",
+      "description": "Modern geometric nail art.",
+      "imageUrl": "https://images.unsplash.com/photo-1618606679166-7f313aa5b26f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuYWlsJTIwYXJ0fGVufDB8fHx8MTc2NTAzMzMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nail art"
+    },
+    {
+      "id": "showcase-4",
+      "description": "Classic French manicure.",
+      "imageUrl": "https://images.unsplash.com/photo-1662389943516-caaf8b0bddb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW5pY3VyZSUyMGZyZW5jaHxlbnwwfHx8fDE3NjUwMzcwOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "manicure french"
+    },
+    {
+      "id": "showcase-5",
+      "description": "Sparkling glitter pedicure.",
+      "imageUrl": "https://images.unsplash.com/photo-1762096177991-4fcf98b19b8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZWRpY3VyZSUyMGdsaXR0ZXJ8ZW58MHx8fHwxNzY1MDM3MDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pedicure glitter"
+    },
+    {
+      "id": "showcase-6",
+      "description": "Subtle nude nail design.",
+      "imageUrl": "https://images.unsplash.com/photo-1650984691897-901ca96d8791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW5pY3VyZSUyMG51ZGV8ZW58MHx8fHwxNzY1MDM3MTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "manicure nude"
+    },
+    {
+      "id": "about-us",
+      "description": "Interior of the modern and clean nail salon.",
+      "imageUrl": "https://images.unsplash.com/photo-1633681138600-295fcd688876?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2NDkzOTMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salon interior"
+    }
+  ]
 }
