@@ -13,7 +13,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm text-secondary-foreground">
-              &copy; {new Date().getFullYear()} YaDay Nails. All rights reserved.
+              &copy; {new Date().getFullYear()} YaDay Nails. Todos los derechos reservados.
             </p>
           </div>
           <div className="flex space-x-6">

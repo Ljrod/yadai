@@ -5,9 +5,9 @@ import { Menu } from "lucide-react";
 
 export function Header() {
   const navLinks = [
-    { href: "#showcase", label: "Our Work" },
-    { href: "#about", label: "About Us" },
-    { href: "#contact", label: "Contact" },
+    { href: "#showcase", label: "Nuestro Trabajo" },
+    { href: "#about", label: "Sobre Nosotros" },
+    { href: "#contact", label: "Contacto" },
   ];
 
   return (
@@ -31,13 +31,13 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-2 ml-auto">
           <Button variant="default" className="hidden sm:flex bg-accent hover:bg-accent/80 text-accent-foreground">
-            Book Now
+            Agendar Ahora
           </Button>
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle Menu</span>
+                <span className="sr-only">Abrir Menú</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
@@ -56,7 +56,7 @@ export function Header() {
                     {link.label}
                   </Link>
                 ))}
-                <Button className="mt-4 bg-accent hover:bg-accent/80 text-accent-foreground">Book Now</Button>
+                <Button className="mt-4 bg-accent hover:bg-accent/80 text-accent-foreground">Agendar Ahora</Button>
               </div>
             </SheetContent>
           </Sheet>

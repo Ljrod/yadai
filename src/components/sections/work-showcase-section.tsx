@@ -23,10 +23,10 @@ export function WorkShowcaseSection() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
             <h2 className="text-3xl font-headline font-bold tracking-tighter sm:text-5xl text-primary">
-              Our Masterpieces
+              Nuestras Obras Maestras
             </h2>
             <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-body">
-              Browse through a gallery of our latest nail art and classic designs. Each one a testament to our dedication to beauty and precision.
+              Navega por una galería de nuestro arte de uñas más reciente y diseños clásicos. Cada uno es un testimonio de nuestra dedicación a la belleza y la precisión.
             </p>
           </div>
         </div>

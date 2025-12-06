@@ -23,14 +23,14 @@ export function AboutUsSection() {
           <div className="flex flex-col justify-center space-y-4">
             <div className="space-y-2">
               <h2 className="text-3xl font-headline font-bold tracking-tighter sm:text-5xl text-primary">
-                Crafted with Care & Creativity
+                Hecho con Cuidado y Creatividad
               </h2>
               <p className="max-w-[600px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-body">
-                Welcome to YaDay, where we believe that every detail matters. Our salon was founded on the principles of quality, artistry, and client satisfaction. We use only the finest products and our talented technicians are dedicated to creating a look that is uniquely you.
+                Bienvenido a YaDay, donde creemos que cada detalle importa. Nuestro salón fue fundado sobre los principios de calidad, arte y satisfacción del cliente. Usamos solo los mejores productos y nuestros talentosos técnicos se dedican a crear un look que es únicamente para ti.
               </p>
             </div>
             <p className="max-w-[600px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-body">
-              Our mission is to provide a serene and luxurious escape from the everyday, leaving you feeling refreshed, confident, and beautiful.
+              Nuestra misión es proporcionar un escape sereno y lujoso de lo cotidiano, dejándote sentir renovada, segura y hermosa.
             </p>
           </div>
         </div>
